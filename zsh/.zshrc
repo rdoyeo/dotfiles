@@ -1,8 +1,11 @@
 eval "$(starship init zsh)"
 export ZSH="$HOME/.oh-my-zsh"
 
+export STARSHIP_CONFIG=~/dotfiles/starship/starship.toml
+export STARSHIP_CACHE=~/.starship/cache
+
 ZSH_THEME="robbyrussell"
-plugins=(git)
+plugins=(git zsh-autosuggestions zsh-syntax-highlighting)
 
 source $ZSH/oh-my-zsh.sh
 
@@ -17,6 +20,7 @@ alias ll="eza -all"
 alias ga="git add ."
 alias lazyvim='NVIM_APPNAME=nvim-lazyvim nvim'
 alias f="fzf --height 40% --layout reverse --border"
+alias src="source ~/dotfiles/zsh/.zshrc"
 
 export FZF_DEFAULT_OPTS=" \
 --color=fg:#cdcdcd \
