@@ -1,3 +1,4 @@
+eval "$(starship init zsh)"
 export ZSH="$HOME/.oh-my-zsh"
 
 ZSH_THEME="robbyrussell"
@@ -13,7 +14,7 @@ fi
 
 # Aliases
 alias ll="eza -all"
-alias sync-media="rsync -avz \"/Users/jyn/Jellyfin/Shows/\" doyeon@100.100.165.110:/mnt/storage/media/shows/ & rsync -avz \"/Users/jyn/Jellyfin/Movies/\" doyeon@100.100.165.110:/mnt/storage/media/movies/"
+alias ga="git add ."
 alias lazyvim='NVIM_APPNAME=nvim-lazyvim nvim'
 alias f="fzf --height 40% --layout reverse --border"
 
