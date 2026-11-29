@@ -1,0 +1,32 @@
+# Window Appearance
+macos-titlebar-style = hidden
+title = " "
+macos-titlebar-proxy-icon = hidden
+background-opacity = 1
+background-blur-radius = 60
+clipboard-read = allow
+# theme = Onenord
+theme = Vague
+background = #000000
+# 151718
+# background = #12120F
+
+# for non-rounded window
+# window-decoration = false
+# macos-window-shadow = false
+# macos-titlebar-style = native
+
+# Fonts and Text
+font-family = FiraMono Nerd Font
+font-style = Medium
+font-size = 15
+
+window-padding-x = 16
+window-padding-y = 16
+
+adjust-cell-height = 25%
+
+# Cursor and Shell Integration
+cursor-style = block
+
+keybind = shift+enter=text:\x1b[13;2u
