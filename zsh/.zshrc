@@ -1,5 +1,9 @@
 eval "$(starship init zsh)"
+export PATH="$(brew --prefix rustup)/bin:$PATH"
 export ZSH="$HOME/.oh-my-zsh"
+export LDFLAGS=-L/opt/homebrew/opt/curl/lib
+export CPPFLAGS=-I/opt/homebrew/opt/curl/include
+export PKG_CONFIG_PATH=/opt/homebrew/opt/curl/lib/pkgconfig
 
 export STARSHIP_CONFIG=~/dotfiles/starship/starship.toml
 export STARSHIP_CACHE=~/.starship/cache
