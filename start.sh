@@ -7,5 +7,5 @@
 brew install git nvim starship fzf bat cmake opencode lua stow
 
 # install casks
-brew install --cask aerospace anki claude-code codex obsidian raycast
+brew install --cask aerospace anki claude-code codex obsidian raycast skim mactex
 
